@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{background:#0a1424;color:#e6eef9;font-family:Segoe UI,sans-serif}.note{padding:14px;border:1px solid #22d3ee}</style>
+<title>SURAKSHA – An Integrated Monitoring System</title>
+<link rel="stylesheet" href="css/style.css" onerror="this.onerror=null;this.href='style.css'">
+</head>
+<body>
+<aside class="side">
+  <div class="brand"><div class="logo">S</div><div><b>SURAKSHA</b><small>Smart Monitoring. Safer Communities.</small></div></div>
+  <nav id="nav" aria-label="Main navigation"></nav>
+  <p class="sdg">Aligned with SDG 3, 6, 9 and 11</p>
+</aside>
+<main>
+  <header class="top">
+    <div><h1 id="title">Dashboard</h1><small id="stamp" class="muted"></small></div>
+    <div class="ctrl">
+      <span class="badge sim">SIMULATED DATA</span>
+      <span id="clock" class="clock"></span>
+      <button id="btnPause" class="btn">Pause</button>
+      <button id="btnDemo" class="btn warn">Demo alert</button>
+      <button id="btnReset" class="btn ghost">Reset</button>
+    </div>
+  </header>
+  <div id="banner" class="banner" hidden></div>
+  <section id="view"><div class="note" id="loadmsg"><b>SURAKSHA is loading…</b> If this message stays, the script file was not found. Extract the <u>entire</u> ZIP first (do not open index.html from inside the ZIP viewer), and keep the <code>css</code> and <code>js</code> folders next to <code>index.html</code>. Then reopen index.html in Chrome.</div></section>
+  <footer class="foot">SURAKSHA – An Integrated Monitoring System. Software demonstration using simulated sensor data; no hardware is connected.</footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="js/app.js" onerror="var s=document.createElement('script');s.src='app.js';document.body.appendChild(s)"></script>
+<noscript><p style="padding:16px">SURAKSHA needs JavaScript enabled.</p></noscript>
+</body>
+</html>
